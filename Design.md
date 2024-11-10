@@ -1,0 +1,1 @@
+This page will dive into the Design Patterns used in this project, how the applications conforms to SOLID principles and the class diagram illustrating the overview of our AutoJudge Application.
