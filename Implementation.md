@@ -1,0 +1,1 @@
+This is a brief description on how to run the AutoJudge application and the setup requirements to execute the job.
