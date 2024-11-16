@@ -14,7 +14,7 @@
 **Tiffany Panchum ID:816034477 _Role: Dev_**
 
 
-_**Submitted Project Scope**_
+## _**Submitted Project Scope**_
 The project will involve the design, development and implementation of an Automated Judge System that evaluates Java assignments submitted by students. The system will assess the correctness, efficiency and adherence to specified requirements by automatically running the submitted code against predefined test cases.
 
 
