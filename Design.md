@@ -3,18 +3,23 @@ This page will dive into the Design Patterns used in this project, how the appli
 Singleton Pattern (for Style class)
 The Style class uses a centralized static method (getConfigValue) to retrieve configuration values. This implies that configuration management relies on a single, shared instance of the configuration data.
 Purpose: Ensures a single source of truth for configuration data across the application.
+
 2. Factory Method Pattern (implied in StyleKey.valueOf)
 The valueOf method in the StyleKey enum converts a string to its corresponding enum instance. While this is part of the Enum implementation, it resembles a factory method that dynamically creates the appropriate key based on input.
 Purpose: Encapsulates the creation logic of StyleKey objects.
+
 3. Builder Pattern (for SplashScreen UI)
 The SplashScreen constructor systematically builds a GUI by combining components like the progress bar, filler panel, and logo.
 Purpose: Incrementally constructs a complex object (the splash screen) by setting various properties and adding components.
+
 4. Strategy Pattern (Config Abstraction)
 The Config interface provides a blueprint for different types of configuration implementations, such as Style. This allows the behavior of the configuration system to change based on the specific class used.
 Purpose: Enables different strategies for managing configurations (e.g., styles, themes).
+
 5. Decorator Pattern (Swing Components Styling)
 The SplashScreen class customizes JProgressBar, JPanel, and other Swing components by decorating them with specific styles like colors, borders, and dimensions.
 Purpose: Dynamically adds behaviors or appearances to components without altering their structure.
+
 6. Facade Pattern (for Config Usage in UI)
 The Style.getConfigValue method acts as a facade for accessing configuration data. The UI classes (like SplashScreen) interact with Style to get configuration values, hiding the underlying complexity of loading or managing configurations.
 Purpose: Simplifies the interface for accessing configuration values.
