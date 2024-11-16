@@ -26,13 +26,13 @@ _Extract and Process Java Files:_ The system will extract Java files from the zi
 
 _Evaluate Code Based on Assignment Rubric:_ Implement a grading system that assesses submissions against the assignment rubric. Generate scores based on criteria such as adherence to naming conventions, code functionality, and proper use of object-oriented principles. 
 
-Generate Detailed Feedback: Produce a PDF report containing the results of the evaluation. Provide corrective feedback for any failures in meeting the required specifications. Include a breakdown of scores for each evaluated aspect of the submission.
+_Generate Detailed Feedback:_ Produce a PDF report containing the results of the evaluation. Provide corrective feedback for any failures in meeting the required specifications. Include a breakdown of scores for each evaluated aspect of the submission.
 
-Testing and Performance Evaluation: Develop a test suite to evaluate the application's performance. Ensure that the application can handle various edge cases and provides accurate evaluations. 
+_Testing and Performance Evaluation:_ Develop a test suite to evaluate the application's performance. Ensure that the application can handle various edge cases and provides accurate evaluations. 
 
-Documentation: Create comprehensive documentation for the application, including setup instructions, usage guidelines, and API documentation.
+_Documentation:_ Create comprehensive documentation for the application, including setup instructions, usage guidelines, and API documentation.
 
-Version Control: Utilize GitHub for code storage and collaboration, ensuring proper version control and project management throughout the development process.
+_Version Control_: Utilize GitHub for code storage and collaboration, ensuring proper version control and project management throughout the development process.
 
 
 
