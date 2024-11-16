@@ -1,10 +1,16 @@
 ### _Welcome to our group's  WIKI Documentation. On this page you will see our Introduction consisting of our Team Members, Project Scope and our Purpose._
 
+
+
 **Group Members:**
 **_Jehlani Joseph_ ID: 816035191 _Role: Dev/Testing_**
+
 **Shivum Praboocharan ID: 816016480**
+
 **Shania Lachee ID: 816027697 _Role: Dev/Documentation_**
+
 **Ronel Ramtahal ID: 816017853 _Role: Lead/Dev_**
+
 **Tiffany Panchum ID:816034477 _Role: Dev_**
 
 
@@ -38,7 +44,7 @@ A test suite to ensure application robustness.
 A final project presentation summarizing the project development and outcomes.
 
 
-_**Exclusions**_
+_**Exclusions:**_
 The system will not include any plagiarism detection.
 It will not integrate with student academic data such as course grades, GPA, or transcripts.
 Advanced security features for file handling beyond basic error-checking (e.g., missing files, incorrect file formats) are outside the scope.
@@ -46,12 +52,12 @@ No direct links to external educational platforms or sensitive information relat
 
 
 
-_**Constraints**_
+_**Constraints:**_
 _Time Constraints: _The project must adhere to a defined schedule for design, implementation, and testing to ensure timely delivery.
 _University Standards:_ The application must adhere to university standards and guidelines for software development.
 
 
-_**Assumptions**_
+_**Assumptions:**_
 Necessary infrastructure, including servers and storage, is in place to support the system’s operations.
 Students and instructors will have access to the platform via an internet connection on their personal devices.
 Instructors will be responsible for configuring the evaluation criteria for each assignment.
@@ -62,5 +68,5 @@ _**Conclusion: **_
 This scope outlines the goals and objectives for the development of the Automated Judge System. The application aims to enhance the efficiency of the submission evaluation process while providing valuable feedback to students for their improvement.
 
 
-_**Purpose**_
+_**Purpose:**_
 This system's purpose is to make the overall grading process for lecturers simpler and time effective by replacing the time-consuming, manual system with one that is automated. This is achieved by using a variety of test cases for student submissions to provide them with timely, accurate and personalized feedback in the form of a PDF report.
