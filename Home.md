@@ -68,5 +68,5 @@ _**Conclusion: **_
 This scope outlines the goals and objectives for the development of the Automated Judge System. The application aims to enhance the efficiency of the submission evaluation process while providing valuable feedback to students for their improvement.
 
 
-_**Purpose:**_
+## _**Purpose:**_
 This system's purpose is to make the overall grading process for lecturers simpler and time effective by replacing the time-consuming, manual system with one that is automated. This is achieved by using a variety of test cases for student submissions to provide them with timely, accurate and personalized feedback in the form of a PDF report.
