@@ -69,4 +69,4 @@ This scope outlines the goals and objectives for the development of the Automate
 
 
 ## _**Purpose:**_
-This system's purpose is to make the overall grading process for lecturers simpler and time effective by replacing the time-consuming, manual system with one that is automated. This is achieved by using a variety of test cases for student submissions to provide them with timely, accurate and personalized feedback in the form of a PDF report.
+By automating the assessment of Java programming assignments, this system aims to improve and expedite the lecturers' grading process. The system creates customized feedback reports in PDF format, handles student responses effectively, and runs thorough test cases to assess compliance with assignment requirements. The time and effort needed for manual grading is greatly decreased, and students are guaranteed timely, accurate, and thorough feedback. Additional features are intended to increase the system's dependability, flexibility, and usability. These include error management, rubric-based scoring, and seamless integration with GitHub for code storage and collaboration.
