@@ -1,7 +1,7 @@
-This page will dive into the Design Patterns used in this project, how the applications conforms to SOLID principles and the class diagram illustrating the overview of our AutoJudge Application.
+This page will explore the Design Patterns used in this project, how the applications conform to SOLID principles, and the class diagram illustrating the overview of our AutoJudge Application.
 
-Singleton Pattern (for Style class)
-The Style class uses a centralized static method (getConfigValue) to retrieve configuration values. This implies that configuration management relies on a single, shared instance of the configuration data.
+1. Singleton Pattern (for Style class)
+The Style class retrieves configuration values using a centralized static method (getConfigValue). This implies that configuration management relies on a single, shared instance of the configuration data.
 Purpose: Ensures a single source of truth for configuration data across the application.
 
 2. Factory Method Pattern (implied in StyleKey.valueOf)
@@ -23,8 +23,10 @@ Purpose: Dynamically adds behaviors or appearances to components without alterin
 6. Facade Pattern (for Config Usage in UI)
 The Style.getConfigValue method acts as a facade for accessing configuration data. The UI classes (like SplashScreen) interact with Style to get configuration values, hiding the underlying complexity of loading or managing configurations.
 Purpose: Simplifies the interface for accessing configuration values.
+
 Improvements for Better Design
-Encapsulate Config Initialization: Move the loading of configuration (loadConfig) into a proper lifecycle method or initialization block in Style.
-Reduce Static Dependency: Use dependency injection for the Config interface to avoid static access and improve testability.
-Enforce Separation of Concerns: Ensure Style is strictly for configurations and not UI-related logic.
+-Encapsulate Config Initialization: Move the configuration loading (loadConfig) into a proper lifecycle method or initialization block in Style.
+-Reduce Static Dependency: Use dependency injection for the Config interface to avoid static access and improve testability.
+-Enforce Separation of Concerns: Ensure Style is strictly for configurations and not UI-related logic.
+
 These patterns collectively ensure modularity, scalability, and reusability in the design.
