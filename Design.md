@@ -27,6 +27,7 @@ _Liskov Substitution Principle (LSP):_
 Any subclass of Judge, such as JavaJudge, can be used in place of the base Judge class without breaking the system. This ensures compatibility through adherence to the abstract methods defined in Judge.
 
 **Javadocs For JavaJudge and Judge**
+
 _http://127.0.0.1:5500/kurohitsugi/target/site/apidocs/com/hado90/judge/JavaJudge.html_
 _http://127.0.0.1:5500/kurohitsugi/target/site/apidocs/com/hado90/judge/Judge.html _
 
