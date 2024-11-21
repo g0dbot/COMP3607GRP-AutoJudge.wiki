@@ -1,0 +1,1 @@
+The initial description of SOLID Principles adhered and Design Patterns was implemented by Shania Lachee; final produced and edited by Tiffany Panchum
