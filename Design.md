@@ -1,35 +1,48 @@
 This page will explore the Design Patterns used in this project, how the applications conform to SOLID principles, and the class diagram illustrating the overview of our AutoJudge Application.
 
-_1. Singleton Pattern (for Style class)_
-The Style class retrieves configuration values using a centralized static method (getConfigValue). This implies that configuration management relies on a single, shared instance of the configuration data.
-Purpose: Ensures a single source of truth for configuration data across the application.
+**_1.JavaJudge and Judge Template Method Pattern:_ **
 
-_2. Factory Method Pattern (implied in StyleKey.valueOf)_
-The valueOf method in the StyleKey enum converts a string to its corresponding enum instance. While this is part of the Enum implementation, it resembles a factory method that dynamically creates the appropriate key based on input.
-Purpose: Encapsulates the creation logic of StyleKey objects.
+The Judge class defines a template that defines the overall flow of judging a submission in the form of abstract methods such as (prepareCriteria, prepareSubmission, judgeSubmission, reportSubmissionResults) that are customized in the JavaJudge subclass.This follows the Template Method Pattern as the base template, Judge, is a skeleton and the subclass, JavaJudge, defines the specifics.
 
-_3. Builder Pattern (for SplashScreen UI)_
-The SplashScreen constructor systematically builds a GUI by combining components like the progress bar, filler panel, and logo.
-Purpose: Incrementally constructs a complex object (the splash screen) by setting various properties and adding components.
+**_SOLID Principles Adhered for JavaJudge and Judge:_**
 
-_4. Strategy Pattern (Config Abstraction)_
-The Config interface provides a blueprint for different types of configuration implementations, such as Style. This allows the behavior of the configuration system to change based on the specific class used.
-Purpose: Enables different strategies for managing configurations (e.g., styles, themes).
+_Single Responsibility Principle (SRP): _
+JavaJudge: Implements the specific logic for judging Java assignments.
+Judge: Abstracts the general flow of judging assignments.
 
-_5. Decorator Pattern (Swing Components Styling)_
-The SplashScreen class customizes JProgressBar, JPanel, and other Swing components by decorating them with specific styles like colors, borders, and dimensions.
-Purpose: Dynamically adds behaviors or appearances to components without altering their structure.
+_Open/Closed Principle (OCP) for Judge_
+The Judge class is open for extension but closed for modification. For example, extending the Judge class with JavaJudge allows new behavior without altering the base class.
 
-_6. Facade Pattern (for Config Usage in UI)_
-The Style.getConfigValue method acts as a facade for accessing configuration data. The UI classes (like SplashScreen) interact with Style to get configuration values, hiding the underlying complexity of loading or managing configurations.
-Purpose: Simplifies the interface for accessing configuration values.
+_Liskov Substitution Principle (LSP) for JavaJudge_
+The JavaJudge class can replace the base Judge class without affecting functionality, as it adheres to the contract defined by the abstract methods in Judge.
 
-**## Improvements for Better Design**
 
-_-Encapsulate Config Initialization:_ Move the configuration loading (loadConfig) into a proper lifecycle method or initialization block in Style.
+_**2.Extractor and ExtractorZip Strategy Pattern **_
+The Extractor interface defines a family of algorithms with the purpose of extracting files from different types of archives. The implementation via the ExtractorZip class uses a specific strategy for extracting ZIP files independent of the clients who use it. This code can be extended to allow other compressed file formats to be extracted via the Extractor interface.
 
-_-Reduce Static Dependency:_ Use dependency injection for the Config interface to avoid static access and improve testability.
+**_SOLID Principles Adhered for JavaJudge and Judge:_**
+_Single Responsibility Principle Adhered for File Utility and ExtractorZip_ 
+The ExtractorZip class solely handles ZIP file extraction. Other functionality such as folder creation is passed to other classes such as  the FileUtility class.
 
-_-Enforce Separation of Concerns:_ Ensure Style is strictly for configurations and not UI-related logic.
+_Open/Closed Principle Adhered for File Extractor_
+The system is open for extension but closed for modification. New extractors can be added by implementing the Extractor interface and registering them without modifying existing code.The filtering logic in filterDirectoryContentByTypes allows for dynamic extensions via parameters (e.g., new file types).
 
-These patterns collectively ensure modularity, scalability, and reusability in the design.
+_Liskov Substitution Principle Adhered for ExtractorZip 
+The Extractor interface ensures that any implementation (ExtractorZip or others) can be substituted without altering the behavior of the FileManager.
+
+_Interface Segregation Principle Adhered for Extractor_
+The Extractor interface ensures that only relevant methods for extraction are exposed to its implementations.
+Clients (e.g., FileManager) depend on abstractions like Extractor and FileUtility rather than concrete implementations.
+
+_Dependency Inversion Principle Adhered for FileManager_
+High-level modules (FileManager) depend on abstractions (Extractor, FileUtility) rather than concrete implementations.
+The FileManager does not directly create or manage the details of file extraction but delegates this to the Extractor interface and its implementations.
+
+
+3.ProcessLogSubscriber and ProcessLogPublisher Observer Pattern
+ProcessLogSubscriber subscribes to updates from the ProcessLogPublisher which notifies the subscriber in real-time when new logs are generated. From this, the ProcessLogPublisher acts as the subject which the ProcessLogSubscriber is the Observer to receive updates based on the state of ProcessLogPublisher.
+
+4.ProcessLogIterator and ProcessLogSubscriber Iterator Pattern
+The ProcessLogSubsciber traverses logs via the ProcessLogIterator in the ProcessLogPublisher. This aligned with the Iterator pattern's goal of decoupling data structures from iteration mechanisms.
+
+
