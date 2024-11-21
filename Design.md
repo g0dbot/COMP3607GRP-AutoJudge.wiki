@@ -61,9 +61,9 @@ High-level modules like FileManager depend on the Extractor abstraction rather t
 
 **JavaDocs For Extractor,ExtractorZip and File Utilities**
 
-_kurohitsugi/target/site/apidocs/com/hado90/fileMgt/extractor/Extractor.html_
-_kurohitsugi/target/site/apidocs/com/hado90/fileMgt/extractor/ExtractorZip.html_
-_kurohitsugi/target/site/apidocs/com/hado90/fileMgt/extractor/FileUtility.html_
+_http://127.0.0.1:5500/kurohitsugi/target/site/apidocs/com/hado90/fileMgt/extractor/Extractor.html_
+_http://127.0.0.1:5500/kurohitsugi/target/site/apidocs/com/hado90/fileMgt/extractor/ExtractorZip.html_
+_http://127.0.0.1:5500/kurohitsugi/target/site/apidocs/com/hado90/fileMgt/extractor/FileUtility.html_
 
 
 **3. ProcessLogSubscriber and ProcessLogPublisher - Observer Pattern**
@@ -76,8 +76,8 @@ The ProcessLogSubscriber receives updates and performs actions accordingly, such
 
 **_Javadocs for ProcessLogSubscriber and ProcessLogPublisher_**
 
-_kurohitsugi/target/site/apidocs/com/hado90/processLogMgt/ProcessLogSubscriber.html_
-_kurohitsugi/target/site/apidocs/com/hado90/processLogMgt/ProcessLogPublisher.html _
+_http://127.0.0.1:5500/kurohitsugi/target/site/apidocs/com/hado90/processLogMgt/ProcessLogSubscriber.html_
+_http://127.0.0.1:5500/kurohitsugi/target/site/apidocs/com/hado90/processLogMgt/ProcessLogPublisher.html _
 
 **4. ProcessLogIterator, ProcessLogSubscriber and ProcessLogPublisher- Iterator Pattern**
 The ProcessLogIterator provides a mechanism to traverse the logs stored in the ProcessLogPublisher class.
@@ -88,9 +88,9 @@ This allows flexibility in how logs are stored while providing a consistent inte
 
 **_Javadocs for ProcessLogIterator, ProcessLogSubscriber and ProcessLogPublisher_**
 
-_kurohitsugi/target/site/apidocs/com/hado90/processLogMgt/ProcessLogIterator.html_
-_kurohitsugi/target/site/apidocs/com/hado90/processLogMgt/ProcessLogSubscriber.html_
-_kurohitsugi/target/site/apidocs/com/hado90/processLogMgt/ProcessLogPublisher.html _
+_http://127.0.0.1:5500/kurohitsugi/target/site/apidocs/com/hado90/processLogMgt/ProcessLogIterator.html_
+_http://127.0.0.1:5500/kurohitsugi/target/site/apidocs/com/hado90/processLogMgt/ProcessLogSubscriber.html_
+_http://127.0.0.1:5500/kurohitsugi/target/site/apidocs/com/hado90/processLogMgt/ProcessLogPublisher.html _
 
 
 
