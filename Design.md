@@ -46,3 +46,12 @@ ProcessLogSubscriber subscribes to updates from the ProcessLogPublisher which no
 The ProcessLogSubsciber traverses logs via the ProcessLogIterator in the ProcessLogPublisher. This aligned with the Iterator pattern's goal of decoupling data structures from iteration mechanisms.
 
 
+
+## Class Diagram Produced by Tiffany Panchum 
+
+
+**_![Auto Judge Class Diagram](https://github.com/user-attachments/assets/2ec3545d-ea5d-4dba-9ae5-c6694b224e21)_**
+
+
+
+
