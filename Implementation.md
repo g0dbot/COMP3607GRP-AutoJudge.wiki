@@ -1,4 +1,4 @@
-This is a brief description on how to run the AutoJudge application and the setup requirements to execute the job.
+_This is a brief description on how to run the AutoJudge application and the setup requirements to execute the job._
 
 1. The program can be initialized by running the Kurohitsugi Java file.
 This initiates the program and presents the interface to run the autojudging process.
@@ -7,10 +7,11 @@ This initiates the program and presents the interface to run the autojudging pro
 The various options can be dragged onto the button or clicked which will open the java file explorer.
 
 The three buttons are as follows:
-_Student Submission Button: _Requires a zip of all student submissions.
+
+_Student Submission Button:_ Requires a zip of all student submissions.
 These submissions must be directly compressed together and cannot be in a compressed as a folder of submissions.
 
-_Test Submission button: _Requires a zip of all tests.
+_Test Submission button:_ Requires a zip of all tests.
 These tests must be directly compressed together and cannot be in a compressed as a folder of submissions.
 
 _Output Path:_ Requires a folder to output the contents of judging.
