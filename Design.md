@@ -1,4 +1,4 @@
-This page will explore the Design Patterns used in this project, how the applications conform to SOLID principles, and the class diagram illustrating the overview of our AutoJudge Application.
+_This page will explore the Design Patterns used in this project, how the applications conform to SOLID principles, and the class diagram illustrating the overview of our AutoJudge Application._
 
 **1. JavaJudge and Judge - Template Method Pattern**
 The Judge class serves as a base class, defining the overall process of judging an assignment as a series of steps represented by abstract methods:
