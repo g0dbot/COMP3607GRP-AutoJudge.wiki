@@ -1,4 +1,4 @@
-Let's dive into the test cases, suites and see how the app works by clicking on the demo video link at the end of this page.
+_Let's dive into the test cases, suites and see how the app works by clicking on the demo video link at the end of this page._
 
 In the prepared submission folder, there are 5 compressed submissions which test:
 
@@ -31,7 +31,9 @@ The prepared Test Folder contains 3 Test Suites:
 
 3._ChatBotTest.java which contains test for ChatBot.java._
 
-_**##  Demo Link**_
+
+_**## Demo Link**_
+
 
 
 
