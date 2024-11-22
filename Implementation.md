@@ -6,6 +6,7 @@ This initiates the program and presents the interface to run the autojudging pro
 2. When the program is initialized, there are three drag-and-drop buttons.
 The various options can be dragged onto the button or clicked which will open the java file explorer.
 
+
 The three buttons are as follows:
 
 _Student Submission Button:_ Requires a zip of all student submissions.
@@ -15,6 +16,7 @@ _Test Submission button:_ Requires a zip of all tests.
 These tests must be directly compressed together and cannot be in a compressed as a folder of submissions.
 
 _Output Path:_ Requires a folder to output the contents of judging.
+
 
 3. After all conditions are met, the judge button will be unlocked indicating that the process can now run.
 By selecting the judge button, the process is initialized and on completion opens the folder of the output path set
