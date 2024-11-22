@@ -2,7 +2,8 @@ Here on our Analysis page we will discuss topics such as Major requirements and 
 
 #### **Major Requirements**   
 
-_**1. Functional Requirements:**  _
+_**1. Functional Requirements:**_
+
 _-File Acceptance and Extraction:_ Project must accept and extract a zipped file containing zero or more student submissions as zipped files.
 
 _-Evaluation:_ Analyze Java classes based on assignment specifications such as class/method/attribute naming conventions and types, behaviour and functionality of methods, expected abstractions and inheritance hierarchies.
@@ -11,19 +12,19 @@ _-Report Genertion:_ A PDF file should be produced which contains all of the Jav
 
 _-Grade Calculation:_ A score should be generated using a assigned rubric with a breakdown of the marks per test for each class.
 
-_-System Perfomance: _A Test suite to evaluate the system's performance.
+_-System Perfomance:_ A Test suite to evaluate the system's performance.
 
 _-Storage:_ Use the Github platform to store the project
 
 
 
-_**2. Non-Functional Requirements:** _
+_**2. Non-Functional Requirements:**_
 
--Compatability: Ensure compatibility with multiple operating systems through proper file path handling.  
+_-Compatability:_ Ensure compatibility with multiple operating systems through proper file path handling.  
 
--Submission Handling: Handle multiple submissions efficiently, with robust error handling for edge cases like missing files, incomplete submissions or wrong file types.  
+_-Submission Handling:_Handle multiple submissions efficiently, with robust error handling for edge cases like missing files, incomplete submissions or wrong file types.  
 
--Code Quality: Follow SOLID principles and design patterns with little to no code smells to provide maintainable, extensible, and clean code.  
+_-Code Quality:_ Follow SOLID principles and design patterns with little to no code smells to provide maintainable, extensible, and clean code.  
 
 
 #### **Use Cases**
